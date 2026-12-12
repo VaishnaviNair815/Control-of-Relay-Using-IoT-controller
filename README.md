@@ -38,10 +38,26 @@ When there is no voltage applied to the coil, COM (common) is connected to NC (n
 In this Arduino  Relay Control Circuit we have used Arduino to control the relay via a BC547 transistor. We have connected transistor base to Arduino pin A0 through a 1k resistor. An AC bulb is used for demonstration.Working is simple, we need to make the RELAY Pin (PIN A0) high to make the Relay module ON and make the RELAY pin low to turn off the Relay Module. The AC light will also turn on and off according to Relay.
 
 ## PROGRAM:
+```
+void setup() {
+  pinMode(7,OUTPUT);
+}
 
+void loop() {
+  digitalWrite(7,HIGH);
+  delay(3000);
+  digitalWrite(7,LOW);
+  delay(3000);
+} 
+```
 ## CIRCUIT DIAGRAM:
+<img width="1712" height="960" alt="Screenshot 2026-12-12 084100" src="https://github.com/user-attachments/assets/8a5e4697-3cee-46c2-a343-e33aae73e7d4" />
 
 ## OUTPUT:
+## ON 
+<img width="1358" height="923" alt="image" src="https://github.com/user-attachments/assets/c50bdd4d-dd49-44b2-a465-b0eba7b08850" />
+## OFF
+<img width="1712" height="960" alt="Screenshot 2026-12-12 084100" src="https://github.com/user-attachments/assets/17659306-0045-477f-ab21-721cd05755ae" />
 
 ## RESULT:
 
